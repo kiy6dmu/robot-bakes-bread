@@ -9,7 +9,10 @@ network.
 
 import base64
 import os
+import sys
 from pathlib import Path
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from image_data import IMAGE_PNG_BASE64
 
